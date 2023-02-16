@@ -6,6 +6,9 @@
 * Som en användare vill jag smidigt kunna spela/pausa/byta låt när jag lyssnar så att jag lätt kan ha full kontroll över mitt musiklyssnande.
 * Som en användare vill jag kunna ställa in olika inställningar relaterade till uppspelningen så att jag kan anpassa mitt lyssnande efter min smak. 
 * Som en användare vill jag kunna lyssna på olika enheter så att jag lätt kan lyssna på musik var jag än befinner mig. 
+* Som en användare vill jag kunna söka efter en låts lyrics om jag inte kommer på vad den heter och ändå få upp låten så att jag lätt kan hitta rätt låt ändå. 
+* Som en användare vill jag kunna parlyssna på musik tillsammans med mina vänner så att vi tillsammans kan njuta av samma musik samtidigt. 
+* Som en användare vill jag snabbt kunna identifiera en låt via appen så att den automatiskt kommer upp så att jag snabbt kan identifiera musik som jag inte känner till sedan tidigare. 
 
 **Sprint 1**
 
