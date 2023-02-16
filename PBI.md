@@ -9,6 +9,7 @@
 * Som en användare vill jag kunna söka efter en låts lyrics om jag inte kommer på vad den heter och ändå få upp låten så att jag lätt kan hitta rätt låt ändå. 
 * Som en användare vill jag kunna parlyssna på musik tillsammans med mina vänner så att vi tillsammans kan njuta av samma musik samtidigt. 
 * Som en användare vill jag snabbt kunna identifiera en låt via appen så att den automatiskt kommer upp så att jag snabbt kan identifiera musik som jag inte känner till sedan tidigare. 
+* Som en användare vill jag kunna ändra tema på appen så att utseendet passar min smak. 
 
 **Sprint 1**
 
