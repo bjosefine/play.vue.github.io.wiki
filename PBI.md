@@ -10,15 +10,16 @@
 **Sprint 1**
 
 **Övergripande mål:** Göra en fungerande hemsida som kan spela musik vars funktionalitet fungerar väl. 
-Kontroller för musikuppspelning. 
-En sökfunktion. 
-Spellistor. 
+* Kontroller för musikuppspelning. 
+* En sökfunktion. 
+* Spellistor. 
 
-Sprint 2: 
-Inloggning med backend. 
-Kunna ändra audioinställningar. 
-Animationer. 
-Ljudigenkännings-funktion. 
+**Sprint 2: **
+
+* Inloggning med backend. 
+* Kunna ändra audioinställningar. 
+* Animationer. 
+* Ljudigenkännings-funktion. 
 
 
 Användaren kommer att börja på startsidan som innehåller en lista över olika typer av musik som är tillgängliga.
