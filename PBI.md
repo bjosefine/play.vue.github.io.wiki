@@ -13,6 +13,7 @@ Som en användare vill jag kunna ställa in olika inställningar relaterade till
 Som en användare vill jag kunna lyssna på olika enheter så att jag lätt kan lyssna på musik var jag än befinner mig. 
 
 **Sprint 1**
+
 **Övergripande mål:** Göra en fungerande hemsida som kan spela musik vars funktionalitet fungerar väl. 
 Kontroller för musikuppspelning. 
 En sökfunktion. 
