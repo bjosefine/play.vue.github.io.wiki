@@ -12,6 +12,7 @@
 * Som en användare vill jag kunna ändra tema på appen så att utseendet passar min smak. 
 * Som en användare vill jag kunna välja genre så att jag snabbt kan lyssna på min favoritgenre. 
 * Som en användare vill jag kunna favoritmarkera album så att jag snabbt kan börja lyssna på mina favoritalbum. 
+* Som en användare vill jag kunna ha en egen profil där alla mina spellistor och favoritmarkeringar sparas så att jag lätt har tillgång till detta. 
 
 **Sprint 1**
 
@@ -21,6 +22,7 @@
 * Kunna skapa spellistor.
 * Responsiv hemsida. 
 * Kunna välja genre. 
+* Profilsida. 
 
 **Sprint 2**
 
