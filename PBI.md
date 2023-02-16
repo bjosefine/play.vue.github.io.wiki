@@ -11,13 +11,14 @@
 * Som en användare vill jag snabbt kunna identifiera en låt via appen så att den automatiskt kommer upp så att jag snabbt kan identifiera musik som jag inte känner till sedan tidigare. 
 * Som en användare vill jag kunna ändra tema på appen så att utseendet passar min smak. 
 * Som en användare vill jag kunna välja genre så att jag snabbt kan lyssna på min favoritgenre. 
+* Som en användare vill jag kunna favoritmarkera album så att jag snabbt kan börja lyssna på mina favoritalbum. 
 
 **Sprint 1**
 
 **Övergripande mål:** Göra en fungerande hemsida som kan spela musik vars funktionalitet fungerar. 
 * Kontroller för musikuppspelning. 
 * En sökfunktion. 
-* Spellistor.
+* Kunna skapa spellistor.
 * Responsiv hemsida. 
 * Kunna välja genre. 
 
