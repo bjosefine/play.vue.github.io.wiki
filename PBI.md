@@ -13,7 +13,7 @@
 
 **Sprint 1**
 
-**Övergripande mål:** Göra en fungerande hemsida som kan spela musik vars funktionalitet fungerar väl. 
+**Övergripande mål:** Göra en fungerande hemsida som kan spela musik vars funktionalitet fungerar. 
 * Kontroller för musikuppspelning. 
 * En sökfunktion. 
 * Spellistor. 
