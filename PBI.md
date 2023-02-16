@@ -2,16 +2,24 @@
 
 Sprint 1
 
-Som en BLABLA vill jag BLABLA så att jag kan BLABLA
-
 Som en användare vill jag kunna söka efter låtar/artister/album så att jag lätt kan hitta det jag söker efter.
 Som en användare vill jag kunna hjärta mina favoritlåtar så att jag lätt kan komma åt dem.
 Som en användare vill jag kunna spara låtar i en spellista så att jag ha en samling med låtar.
+Som en användare vill jag smidigt kunna spela/pausa/byta låt när jag lyssnar så att jag lätt kan ha full kontroll över mitt musiklyssnande. 
+Som en användare vill jag kunna ställa in olika inställningar relaterade till uppspelningen så att jag kan anpassa mitt lyssnande efter min smak. 
+Som en användare vill jag kunna lyssna på olika enheter så att jag lätt kan lyssna på musik var jag än befinner mig. 
 
+Sprint 1
+Övergripande mål: Göra en fungerande hemsida som kan spela musik vars funktionalitet fungerar väl. 
 Kontroller för musikuppspelning. 
 En sökfunktion. 
-Spellista. 
-Inloggning. 
+Spellistor. 
+
+Sprint 2: 
+Inloggning med backend. 
+Kunna ändra audioinställningar. 
+Animationer. 
+Shazam.
 
 
 Användaren kommer att börja på startsidan som innehåller en lista över olika typer av musik som är tillgängliga.
