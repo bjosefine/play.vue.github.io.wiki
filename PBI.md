@@ -1,7 +1,5 @@
 **User Stories**
 
-Sprint 1
-
 Som en användare vill jag kunna söka efter låtar/artister/album så att jag lätt kan hitta det jag söker efter.
 
 Som en användare vill jag kunna hjärta mina favoritlåtar så att jag lätt kan komma åt dem.
@@ -14,8 +12,8 @@ Som en användare vill jag kunna ställa in olika inställningar relaterade till
 
 Som en användare vill jag kunna lyssna på olika enheter så att jag lätt kan lyssna på musik var jag än befinner mig. 
 
-Sprint 1
-Övergripande mål: Göra en fungerande hemsida som kan spela musik vars funktionalitet fungerar väl. 
+**Sprint 1**
+**Övergripande mål:** Göra en fungerande hemsida som kan spela musik vars funktionalitet fungerar väl. 
 Kontroller för musikuppspelning. 
 En sökfunktion. 
 Spellistor. 
