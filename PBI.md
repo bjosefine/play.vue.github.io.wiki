@@ -4,9 +4,15 @@ Sprint 1
 
 Som en BLABLA vill jag BLABLA så att jag kan BLABLA
 
-Som en användare vill jag kunna söka efter låtar/artister/album så att jag lätt kan hitta det jag söker efter
-Som en användare vill jag kunna hjärta mina favoritlåtar så att jag lätt kan komma åt dem
-Som en användare vill jag kunna spara låtar i en spellista så att jag ha en samling med låtar
+Som en användare vill jag kunna söka efter låtar/artister/album så att jag lätt kan hitta det jag söker efter.
+Som en användare vill jag kunna hjärta mina favoritlåtar så att jag lätt kan komma åt dem.
+Som en användare vill jag kunna spara låtar i en spellista så att jag ha en samling med låtar.
+
+Kontroller för musikuppspelning. 
+En sökfunktion. 
+Spellista. 
+Inloggning. 
+
 
 Användaren kommer att börja på startsidan som innehåller en lista över olika typer av musik som är tillgängliga.
 
