@@ -14,7 +14,7 @@
 * En sökfunktion. 
 * Spellistor. 
 
-**Sprint 2: **
+**Sprint 2**
 
 * Inloggning med backend. 
 * Kunna ändra audioinställningar. 
