@@ -19,7 +19,7 @@ Sprint 2:
 Inloggning med backend. 
 Kunna ändra audioinställningar. 
 Animationer. 
-Shazam.
+Ljudigenkännings-funktion. 
 
 
 Användaren kommer att börja på startsidan som innehåller en lista över olika typer av musik som är tillgängliga.
