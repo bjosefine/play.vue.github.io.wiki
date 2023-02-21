@@ -1,3 +1,0 @@
-* **Git clone** - Behövs bara för första gången för att få tillgång till mappen "play.vue.github.io" för projektet så att man sen kan köra alla andra kommandon. Detta kommer vi inte behöva använda igen eftersom att vi alla har fått tillgång till mappen på vår dator. 
-* **Git pull** - Laddar ner den uppdaterade versionen av projektet. Gör alltid en git pull på morgonen och efter lunch (minst).
-* **Git add, git commit och git push** - Om man har gjort något i koden så gör man en git add -> git commit och -> git push för att ladda upp sina ändringar till Github projektet så att alla andra kan se dina ändringar och fortsätta koda i den nya versionen av projektet. Gör en git commit och git push innan lunch och på eftermiddagen (minst). 
