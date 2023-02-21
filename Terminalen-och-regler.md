@@ -11,7 +11,7 @@
 * Skriv tydliga commit-meddelanden.
 * Tydliga namn på variabler/klasser/ID:n.
 
-# Regler för textformatering. 
+# Regler för textformatering
 * Pascal på Vue router-elementen och på Vue-filernas namn, och våra egna komponenter. Vue-filerna måste bestå av två ord. 
 * Kebabcase på props, emit (på ett ställe, se handout.) 
 * Camelcase på variabler, klasser, id:n. 
