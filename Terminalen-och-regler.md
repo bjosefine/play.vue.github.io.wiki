@@ -5,6 +5,15 @@
 * **Git log** - Kör detta kommandot för att se de senaste uppladdningarna.
 
 # Regler
+* Allt ska vara på engelska. 
 * Alla **måste** skriva kommentarer för **allt** de gör. Gör en början och ett slut på kommentaren och lägg koden emellan. Kommentarer måste vara på engelska. Obligatoriskt!
 * Vi kör alltid git add . så att alla filer uppdateras.
+* Skriv tydliga commit-meddelanden.
+* Tydliga namn på variabler/klasser/ID:n.
+
+# Regler för textformatering. 
+* Pascal på Vue router-elementen och på Vue-filernas namn, och våra egna komponenter. Vue-filerna måste bestå av två ord. 
+* Kebabcase på props, emit (på ett ställe, se handout.) 
+* Camelcase på variabler, klasser, id:n. 
+* Om det inte behövs Kebabcase använd Camelcase. 
 
