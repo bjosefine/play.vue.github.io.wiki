@@ -1,4 +1,4 @@
-**Dagens mål: **
+**Dagens mål:**
 * Börja med Git-grejen. 
 * Gör ett merge-fel. 
 * Installera axios. 
