@@ -19,14 +19,14 @@
 **Övergripande mål:** Göra en fungerande hemsida som kan spela musik vars funktionalitet fungerar. 
 * Kontroller för musikuppspelning. 
 * En sökfunktion. 
-* Kunna skapa spellistor.
 * Responsiv hemsida. 
-* Kunna välja genre. 
-* Profilsida. 
+* Kunna välja genre.  
 
 **Sprint 2**
 
 * Inloggning med backend. 
+* Profilsida.
+* Kunna skapa spellistor.
 * Kunna ändra audioinställningar. 
 * Animationer. 
 * Ljudigenkännings-funktion. 
